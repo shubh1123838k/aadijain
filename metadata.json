@@ -1,0 +1,6 @@
+{
+  "name": "Swadishtam — Sweets, Snacks & North Indian · Indirapuram · Since 2007",
+  "description": "Swadishtam, G.C. Shopics, Mall Road, Ahinsa Khand 2, Indirapuram. Mithai, namkeen, North Indian, Chinese and tandoori since 2007. Order for delivery on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
